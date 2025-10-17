@@ -1,0 +1,14 @@
+.box1{
+    width: 200px;
+    height: 200px;
+    border: solid 3px rgb(15, 108, 131);
+    padding: 40px;
+    margin: 30px;
+    box-sizing: border-box;
+}
+.box2{
+    border: solid 3px rgb(15, 108, 131);
+    padding: 40px;
+    margin: 30px;
+    box-sizing: content-box;
+}
